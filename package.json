@@ -1,0 +1,35 @@
+{
+  "name": "site-check",
+  "version": "1.0.0",
+  "description": "10-pillar live website security, TLS, DNS/email auth, performance, broken links, and launch-readiness auditor skill & zero-dependency CLI.",
+  "type": "module",
+  "bin": {
+    "site-check": "./skills/site-check/scripts/audit.mjs",
+    "site-check-fix": "./skills/site-check/scripts/fix.mjs"
+  },
+  "scripts": {
+    "audit": "node ./skills/site-check/scripts/audit.mjs",
+    "fix": "node ./skills/site-check/scripts/fix.mjs"
+  },
+  "keywords": [
+    "security-headers",
+    "tls",
+    "dns",
+    "dmarc",
+    "spf",
+    "performance",
+    "seo",
+    "a11y",
+    "agent-skill",
+    "cli"
+  ],
+  "author": "Kristofers Sondors <kristofers.sondors@gmail.com>",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/KristofersSondors/site-check.git"
+  }
+}
